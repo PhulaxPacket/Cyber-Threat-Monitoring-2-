@@ -1,0 +1,25 @@
+SOC INCIDENT REPORT
+
+Alert ID: SOC-2026-014
+
+A workstation attempted 135 failed login attempts within 2 minutes from IP address 185.45.22.14.
+
+Questions:
+1. What type of cyber attack is shown?
+-A possible brute force attack where an attacker repeatedly attempts to log in using multiple password combinations.
+
+2. What indicators make the activity suspicious?
+-The 135 failed login attempts in a very short period (2 minutes) from the same IP address.
+-Unusual login frequency that exceeds normal user behavior, and a repeated authentication failures from a single IP address
+
+3. What immediate action should the SOC analyst perform?
+-Immediately check the policy and block the ip address on the firewall.
+-Review authentication logs and affected accounts also check if any account was successfully compromised
+-Get the logs for further investigation.
+-Escalate the incident if additional malicious activity is detected
+
+4. What severity level should be assigned?
+-High Severity
+
+5. Give one recommendation to prevent this attack.
+-Enable Multi-Factor Authentication (MFA) to add an extra security layer even if passwords are compromised.
